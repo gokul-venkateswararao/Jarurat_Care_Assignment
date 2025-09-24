@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "name": "Gokul",
+    "age": 80,
+    "contact": "+91-9876543210",
+    "gender": "Male",
+    "address": "chennai, India",
+    "notes": "Diabetic, needs regular checkups"
+  },
+  {
+    "id": 2,
+    "name": "Yokesh",
+    "age": 49,
+    "contact": "+91-9123456780",
+    "gender": "Male",
+    "address": "Hyderabad, India",
+    "notes": "Allergic to penicillin"
+  },
+  {
+    "id": 3,
+    "name": "Bharath",
+    "age": 57,
+    "contact": "+91-9988776655",
+    "gender": "Male",
+    "address": "Chennai, India",
+    "notes": "High blood pressure"
+  },
+  {
+    "id": 4,
+    "name": "Rossy",
+    "age": 65,
+    "contact": "+91-9112233445",
+    "gender": "Male",
+    "address": "Uttar Pradesh, India",
+    "notes": "Heart surgery"
+  },
+  {
+    "id": 5,
+    "name": "Rudhish",
+    "age": 65,
+    "contact": "+91-9112233445",
+    "gender": "Male",
+    "address": "Coimbatore, India",
+    "notes": "Recovering from surgery"
+  },
+  {
+    "id": 6,
+    "name": "Dhanesh",
+    "age": 70,
+    "contact": "+91-9001122334",
+    "gender": "Male",
+    "address": "Bangalore, India",
+    "notes": "Asthma"
+  }
+]
