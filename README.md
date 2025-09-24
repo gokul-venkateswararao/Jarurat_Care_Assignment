@@ -1,4 +1,18 @@
 # Jarurat_Care_Assessment
+
+# Firstly you should Install npm before you gonna start the application, 
+# because it doesn't have node modules, so it won't work without installing the NPM
+# follow the points below 
+
+## How to Run
+
+1. Download or unzip the project.
+2. Open terminal in the project folder.
+3. Run:
+   npm install
+4. After installation, start the app with:
+   npm start
+
 #  Patient Records Dashboard
 
 A responsive **ReactJS** application for managing patient records.  
